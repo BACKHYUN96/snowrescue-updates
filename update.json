@@ -1,11 +1,11 @@
 {
    "app" : {
-      "bytes" : 4378259,
-      "code" : 17,
-      "file" : "v0.17/SnowRescue-0.17.apk",
-      "name" : "0.17",
-      "notes" : "산 너머에 도시가 생겼어요! 구조 30대 + 50만원으로 다리를 개통하세요. 도시 구조는 1.3배!",
-      "sha256" : "87329be7f33ffc9251db8efb5bf26dab8385b1d6ba8edb75d07ef37688fa3c71"
+      "bytes" : 4414353,
+      "code" : 18,
+      "file" : "v0.18/SnowRescue-0.18.apk",
+      "name" : "0.18",
+      "notes" : "정비소 워프, 택시·배달트럭·구급차, 제설 계약, 좁은 골목",
+      "sha256" : "342865dfd60e97c0d25ced97e50ed675c0efeaa6c469326b8daa8881a83eacb1"
    },
    "patches" : {
       "16" : {
