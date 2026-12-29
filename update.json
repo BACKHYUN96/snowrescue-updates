@@ -1,11 +1,11 @@
 {
    "app" : {
-      "bytes" : 4162289,
-      "code" : 11,
-      "file" : "v0.11/SnowRescue-0.11.apk",
-      "name" : "0.11",
-      "notes" : "야간 수당! 산길, 야간, 눈보라 보너스가 서로 곱해져요.",
-      "sha256" : "f57db33bd3546e905d588dd8a0d6d31a82ad545f361905f02ce2873a65975d32"
+      "bytes" : 4317383,
+      "code" : 12,
+      "file" : "v0.12/SnowRescue-0.12.apk",
+      "name" : "0.12",
+      "notes" : "초대형 제설차 설산의 왕, 염화칼슘·안개등·스노체인, 그래픽 대개편!",
+      "sha256" : "76f5e18b9e57d75d7fde988c0afff1b1e2b15b3573752bc3a73975efa949077a"
    },
    "patches" : {
       "8" : {
