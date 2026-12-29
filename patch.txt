@@ -1,2 +1,0 @@
-# developer present no. 2
-gift = 2 3000000
