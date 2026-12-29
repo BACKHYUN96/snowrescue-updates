@@ -1,11 +1,11 @@
 {
    "app" : {
-      "bytes" : 4180047,
-      "code" : 9,
-      "file" : "v0.9/SnowRescue-0.9.apk",
-      "name" : "0.9",
-      "notes" : "버스와 화물 트럭 구조, 그리고 눈보라가 추가됐어요!",
-      "sha256" : "1740462238d75198062e0be83d543ad99df28c9144dc3a8c9175fac4fca58bb0"
+      "bytes" : 4180617,
+      "code" : 10,
+      "file" : "v0.10/SnowRescue-0.10.apk",
+      "name" : "0.10",
+      "notes" : "시간이 흘러요! 새벽, 낮, 해 질 녘, 밤이 바뀌고 낮에도 눈보라가 와요.",
+      "sha256" : "6b57756f96d0a920694015aad3d944b00b3c97a762ceae30f77269c9418a29e0"
    },
    "patches" : {
       "8" : {
