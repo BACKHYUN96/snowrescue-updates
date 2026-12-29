@@ -1,11 +1,11 @@
 {
    "app" : {
-      "bytes" : 4314870,
-      "code" : 13,
-      "file" : "v0.13/SnowRescue-0.13.apk",
-      "name" : "0.13",
-      "notes" : "진짜 운전석! 페달·조이스틱·자유 시점, 하향등·상향등·노란 안개등·회전 경광등",
-      "sha256" : "4901baabcd413f4050dcff3959311120aa3e38502315143439d19acf97ac2311"
+      "bytes" : 4242962,
+      "code" : 14,
+      "file" : "v0.14/SnowRescue-0.14.apk",
+      "name" : "0.14",
+      "notes" : "화면이 시원하게! 필요한 때만 나오는 정보, 구조하면 +금액, 운전 중 1초 뒤 시점 자동 복귀",
+      "sha256" : "a2dc57e656d8de38e64d6fd947eac36cf79df6e1ef248ea3df521528bd866a8c"
    },
    "patches" : {
       "8" : {
