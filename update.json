@@ -1,11 +1,11 @@
 {
    "app" : {
-      "bytes" : 4242962,
-      "code" : 14,
-      "file" : "v0.14/SnowRescue-0.14.apk",
-      "name" : "0.14",
-      "notes" : "화면이 시원하게! 필요한 때만 나오는 정보, 구조하면 +금액, 운전 중 1초 뒤 시점 자동 복귀",
-      "sha256" : "a2dc57e656d8de38e64d6fd947eac36cf79df6e1ef248ea3df521528bd866a8c"
+      "bytes" : 4351112,
+      "code" : 15,
+      "file" : "v0.15/SnowRescue-0.15.apk",
+      "name" : "0.15",
+      "notes" : "튜닝 4~5단계, 탱크로리, 동쪽 새 마을, 직원 고용(최대 3명)이 추가됐어요",
+      "sha256" : "487920bfac7b5022997b96d226252d8cb832cc1120a2924c72f44b322103ea58"
    },
    "patches" : {
       "8" : {
