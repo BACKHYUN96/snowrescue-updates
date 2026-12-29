@@ -1,11 +1,11 @@
 {
    "app" : {
-      "bytes" : 4414353,
-      "code" : 18,
-      "file" : "v0.18/SnowRescue-0.18.apk",
-      "name" : "0.18",
-      "notes" : "정비소 워프, 택시·배달트럭·구급차, 제설 계약, 좁은 골목",
-      "sha256" : "342865dfd60e97c0d25ced97e50ed675c0efeaa6c469326b8daa8881a83eacb1"
+      "bytes" : 4358771,
+      "code" : 19,
+      "file" : "v0.18.1/SnowRescue-0.18.1.apk",
+      "name" : "0.18.1",
+      "notes" : "켤 때 까만 화면이 오래 나오던 문제를 고쳤어요. 로딩이 훨씬 빨라졌어요",
+      "sha256" : "6ca7b9c5d9a14fbf2c41c334d3ab0fb0856fcff3999759ba7ca856c108dad606"
    },
    "patches" : {
       "16" : {
